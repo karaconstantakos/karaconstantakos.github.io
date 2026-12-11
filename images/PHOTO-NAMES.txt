@@ -1,0 +1,11 @@
+Photos on the site (already added):
+  kara.jpg            - your headshot (About)
+  grace-jumping.jpg   - top of the page
+  riding.jpg          - Higher Horses section (Tryon)
+  ridgway.jpg         - Higher Horses banner (Ridgway, Colorado)
+
+To swap one, save a new photo with the same name over the old one.
+
+Photography gallery (optional):
+  Add your own photos named photo-1.jpg, photo-2.jpg ... up to photo-9.jpg.
+  The gallery appears under "Outside of work" as soon as at least one is added.

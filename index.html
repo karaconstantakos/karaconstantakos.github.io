@@ -3,102 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kara Constantakos | CRM &amp; Marketing Operations</title>
-  <meta name="description" content="Kara Constantakos — CRM, marketing operations, and sales operations leader in professional sports.">
+  <title>Kara Constantakos</title>
+  <meta name="description" content="Kara Constantakos: CRM and marketing at Inter Miami CF, rider, photographer, and founder of Higher Horses.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
+    /* Colors: change these to restyle the whole site */
     :root {
-      --ink: #14213d;
-      --text: #3a4256;
-      --muted: #6b7286;
-      --bg: #fbf9f5;
-      --card: #ffffff;
-      --line: #e7e2d8;
-      --accent: #b5674d;
-      --accent-soft: #f4e7e1;
-      --max: 1040px;
+      --ink: #1f2b31;      /* text */
+      --soft: #5c6a70;     /* secondary text */
+      --ocean: #23779c;    /* links and accents */
+      --sea: #e1efea;      /* Higher Horses background */
+      --line: #dbe3e1;     /* thin rules */
+      --paper: #ffffff;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: "Inter", system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.65; font-size: 17px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    h1, h2, h3 { font-family: "Fraunces", Georgia, serif; color: var(--ink); line-height: 1.2; font-weight: 600; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body { font-family: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--paper); font-size: 17px; line-height: 1.65; }
+    img { display: block; max-width: 100%; }
+    a { color: var(--ocean); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { color: var(--ink); }
+    a:focus-visible { outline: 2px solid var(--ocean); outline-offset: 3px; }
+    .serif { font-family: "Cormorant Garamond", Georgia, serif; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
+    section { padding: 110px 0; }
+    h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(40px, 5vw, 60px); line-height: 1; letter-spacing: -.01em; margin-bottom: 44px; }
+    p + p { margin-top: 16px; }
 
     /* Nav */
-    nav { position: sticky; top: 0; background: rgba(251,249,245,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 10; }
-    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
-    .logo { font-family: "Fraunces", serif; font-weight: 600; color: var(--ink); font-size: 20px; }
-    .links { display: flex; gap: 28px; list-style: none; }
-    .links a { color: var(--text); font-size: 15px; font-weight: 500; }
-    .links a:hover { color: var(--accent); text-decoration: none; }
+    nav { padding: 26px 0; }
+    nav .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap; }
+    nav .name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600; color: var(--ink); text-decoration: none; }
+    nav ul { list-style: none; display: flex; gap: 28px; flex-wrap: wrap; }
+    nav ul a { color: var(--ink); text-decoration: none; font-size: 15px; }
+    nav ul a:hover { color: var(--ocean); }
 
     /* Hero */
-    .hero { padding: 110px 0 90px; }
-    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 18px; }
-    .hero h1 { font-size: clamp(40px, 6vw, 64px); max-width: 800px; margin-bottom: 24px; }
-    .hero p { font-size: 20px; max-width: 640px; color: var(--muted); margin-bottom: 36px; }
-    .btns { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn { display: inline-block; padding: 13px 26px; border-radius: 999px; font-weight: 600; font-size: 15px; }
-    .btn-primary { background: var(--ink); color: #fff; }
-    .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); }
-    .btn:hover { text-decoration: none; opacity: .88; }
+    .hero { padding: 40px 0 0; }
+    .hero .wrap { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: end; }
+    .hero h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(64px, 9vw, 128px); line-height: .9; letter-spacing: -.02em; margin-bottom: 36px; }
+    .hero p { font-size: 19px; max-width: 30ch; color: var(--soft); }
+    .hero p strong { color: var(--ink); font-weight: 500; }
+    .hero figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+    figcaption { font-size: 14px; color: var(--soft); margin-top: 10px; }
 
-    /* Stats */
-    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 70px; }
-    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
-    .stat strong { display: block; font-family: "Fraunces", serif; font-size: 34px; color: var(--ink); }
-    .stat span { font-size: 15px; color: var(--muted); }
+    /* About */
+    .about { display: grid; grid-template-columns: 4fr 7fr; gap: 72px; align-items: start; }
+    .about img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; }
+    .about .text { max-width: 60ch; }
+    .about .text p:first-child { font-family: "Cormorant Garamond", Georgia, serif; font-size: 30px; line-height: 1.25; margin-bottom: 24px; }
+    .facts { margin-top: 40px; display: grid; grid-template-columns: max-content 1fr; border-top: 1px solid var(--line); }
+    .facts dt, .facts dd { padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .facts dt { color: var(--soft); font-size: 15px; padding-right: 32px; }
 
-    /* Sections */
-    section { padding: 80px 0; border-top: 1px solid var(--line); }
-    section h2 { font-size: 36px; margin-bottom: 36px; }
-    .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; }
-    .about-grid p + p { margin-top: 16px; }
-    .photo { aspect-ratio: 4/5; border-radius: 14px; background: var(--accent-soft); display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 14px; font-weight: 500; text-align: center; padding: 20px; }
-    .photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+    /* Experience */
+    .exp { border-top: 1px solid var(--line); }
+    .role { display: grid; grid-template-columns: 180px 1fr; gap: 32px; padding: 34px 0; border-bottom: 1px solid var(--line); }
+    .role .when { color: var(--soft); font-size: 15px; padding-top: 6px; }
+    .role h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15; }
+    .role .where { color: var(--soft); margin-bottom: 14px; }
+    .role ul { padding-left: 18px; max-width: 68ch; }
+    .role li + li { margin-top: 6px; }
+    .role-photo { margin-top: 24px; max-width: 420px; }
+    .tools { margin-top: 44px; max-width: 72ch; }
+    .tools strong { font-weight: 600; }
+    .download { display: inline-block; margin-top: 28px; font-weight: 500; }
 
-    .job { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 28px 0; border-bottom: 1px solid var(--line); }
-    .job:last-child { border-bottom: none; }
-    .job .org { font-weight: 600; color: var(--ink); }
-    .job .org small { display: block; font-weight: 400; color: var(--muted); font-size: 14px; }
-    .job h3 { font-size: 22px; margin-bottom: 10px; }
-    .job ul { padding-left: 20px; }
-    .job li { margin-bottom: 6px; }
+    /* Higher Horses */
+    .horses { background: var(--sea); }
+    .horses .banner { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; margin-bottom: 64px; }
+    .horses .cols { display: grid; grid-template-columns: 7fr 4fr; gap: 72px; align-items: start; }
+    .horses .cols h2 { margin-bottom: 28px; }
+    .horses .text { max-width: 60ch; }
+    .medal { margin: 28px 0; padding-left: 18px; border-left: 3px solid var(--ocean); }
+    .medal strong { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 24px; font-weight: 600; }
+    .horses .riding img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px; }
-    .card .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
-    .card h3 { font-size: 21px; margin-bottom: 10px; }
-    .card p { font-size: 16px; }
+    /* Outside of work */
+    .interests { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+    .interests h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: 28px; margin-bottom: 8px; }
+    .interests p { color: var(--soft); }
+    .interests img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 18px; }
 
-    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
-    .skills span { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 500; color: var(--ink); }
+    /* Photography gallery: hides itself until photos are added */
+    .gallery { columns: 3; column-gap: 12px; margin-top: 72px; }
+    .gallery[hidden] { display: none; }
+    .gallery img { width: 100%; margin-bottom: 12px; break-inside: avoid; }
 
-    .hh { background: var(--ink); color: #dfe3ee; border-radius: 18px; padding: 48px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; }
-    .hh h2 { color: #fff; margin-bottom: 14px; }
-    .hh .eyebrow { color: #e3a58f; }
-    .hh .btn { background: #fff; color: var(--ink); }
+    /* Contact */
+    .contact { border-top: 1px solid var(--line); }
+    .contact p { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(30px, 4vw, 44px); line-height: 1.2; max-width: 22ch; }
+    .contact .links { margin-top: 28px; display: flex; gap: 28px; flex-wrap: wrap; font-size: 17px; font-family: "Hanken Grotesk", Arial, sans-serif; }
+    footer { padding: 28px 0 40px; color: var(--soft); font-size: 14px; }
 
-    .contact { text-align: center; }
-    .contact p { max-width: 560px; margin: 0 auto 30px; color: var(--muted); }
-    .contact .btns { justify-content: center; }
-
-    footer { padding: 32px 0; text-align: center; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
-
-    /* Mobile */
-    @media (max-width: 760px) {
-      body { font-size: 16px; }
-      .links { display: none; }
-      .hero { padding: 70px 0 60px; }
-      .stats { grid-template-columns: 1fr; }
-      .about-grid, .hh { grid-template-columns: 1fr; }
-      .job { grid-template-columns: 1fr; gap: 10px; }
-      .hh { padding: 32px 24px; }
-      section { padding: 60px 0; }
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+      .wrap { padding: 0 22px; }
+      .hero .wrap, .about, .horses .cols, .interests { grid-template-columns: 1fr; gap: 36px; }
+      .about img { max-width: 360px; }
+      .horses .riding { max-width: 320px; }
+      .role { grid-template-columns: 1fr; gap: 6px; }
+      .gallery { columns: 2; }
+      nav ul { gap: 18px; }
     }
   </style>
 </head>
@@ -106,12 +114,11 @@
 
   <nav>
     <div class="wrap">
-      <a href="#" class="logo">Kara Constantakos</a>
-      <ul class="links">
+      <a href="#" class="name">Kara Constantakos</a>
+      <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#horses">Higher Horses</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -119,135 +126,164 @@
 
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">CRM · Marketing Operations · Sports Business</p>
-      <h1>I turn fan data into campaigns that sell tickets.</h1>
-      <p>I'm a CRM and sales operations leader in professional sports. I build Salesforce Marketing Cloud journeys, run paid media, and connect ticketing, BI, and marketing teams around one view of the fan.</p>
-      <div class="btns">
-        <a href="#work" class="btn btn-primary">See my work</a>
-        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      <div>
+        <h1>Kara Constantakos</h1>
+        <p><strong>CRM and marketing strategy at Inter Miami CF.</strong> I also ride, take photos, and design. Based in South Florida.</p>
       </div>
-
-      <div class="stats">
-        <div class="stat"><strong>$1M+</strong><span>Annual paid media budget managed</span></div>
-        <div class="stat"><strong>5x+</strong><span>Return on ad spend</span></div>
-        <div class="stat"><strong>2</strong><span>Pro sports organizations (MLS &amp; NHL)</span></div>
-      </div>
+      <figure>
+        <img src="images/grace-jumping.jpg" alt="Kara riding Grace over a jump">
+        <figcaption>Grace and me in the show ring.</figcaption>
+      </figure>
     </div>
   </header>
 
   <section id="about">
-    <div class="wrap about-grid">
-      <div>
-        <h2>About me</h2>
-        <p>I'm the Manager of Sales &amp; Service Operations at Inter Miami CF, where I run email marketing, paid media, Salesforce CRM administration, and Marketing Cloud operations. My work sits where marketing, ticketing, and data meet.</p>
-        <p>Before Miami, I was a CRM Analyst with the Nashville Predators. I like the technical side (SQL, segmentation, HTML email) as much as the strategy. The best campaigns need both.</p>
-        <p>Outside of work, I own and run Higher Horses LLC, an equestrian business here in South Florida.</p>
-      </div>
-      <div class="photo">
-        <!-- To add your photo: put a file named headshot.jpg in this folder, then replace this line with:
-             <img src="headshot.jpg" alt="Kara Constantakos"> -->
-        Your headshot goes here
+    <div class="wrap about">
+      <img src="images/kara-portrait.jpg" alt="Kara Constantakos">
+      <div class="text">
+        <p>I work where marketing and data meet, and I like both sides of it.</p>
+        <p>At Inter Miami CF I manage CRM and marketing strategy and operations: campaigns, paid media, and the Salesforce systems behind them.</p>
+        <p>Outside of work I ride my mare Grace, take photos, and do design projects. I also stay active with Pilates and running.</p>
+        <dl class="facts">
+          <dt>Based in</dt><dd>South Florida</dd>
+          <dt>Work</dt><dd>Inter Miami CF</dd>
+          <dt>Riding</dt><dd>Grace, a Warmblood mare</dd>
+          <dt>Into</dt><dd>Photography, Design, Health &amp; Fitness</dd>
+        </dl>
       </div>
     </div>
   </section>
 
-  <section id="experience">
+  <section id="experience" style="padding-top: 0">
     <div class="wrap">
       <h2>Experience</h2>
-
-      <div class="job">
-        <div class="org">Inter Miami CF<small>Major League Soccer · Miami, FL</small></div>
-        <div>
-          <h3>Manager, Sales &amp; Service Operations</h3>
-          <ul>
-            <li>Own email marketing, Salesforce CRM administration, and Salesforce Marketing Cloud operations for ticketing.</li>
-            <li>Manage a $1M+ paid media budget across digital channels, reaching 5x+ ROAS through channel allocation and creative testing.</li>
-            <li>Build automated journeys for season ticket renewals, lead generation, and single-match sales.</li>
-            <li>Work with ticketing, BI, digital, and marketing teams to move fans from first visit to season ticket member.</li>
-          </ul>
-          <p style="margin-top:10px;font-size:15px;color:var(--muted)">Previously Manager, CRM &amp; Marketing Strategy</p>
+      <div class="exp">
+        <div class="role">
+          <div class="when">2023 to now</div>
+          <div>
+            <h3>Manager, CRM &amp; Marketing Strategy &amp; Operations</h3>
+            <div class="where">Inter Miami CF, Fort Lauderdale</div>
+            <ul>
+              <li>Run revenue-generating marketing campaigns across ticketing, digital, creative, partnerships, sponsorship, and agency teams.</li>
+              <li>Own ticketing campaigns end to end, from brief and timeline through creative approvals and performance reporting to senior leadership.</li>
+              <li>Direct a $1M+ paid media budget across channels, reaching 4x+ ROAS.</li>
+              <li>Own the CRM and marketing technology stack in Salesforce Sales &amp; Service Cloud and Marketing Cloud, including segmentation, SQL/SOQL, and automated lead flows.</li>
+              <li>Support sponsorship activation across email marketing.</li>
+              <li>Build performance dashboards that inform budget, pricing, and operational strategy.</li>
+            </ul>
+            <figure class="role-photo">
+              <img src="images/mls-cup.jpg" alt="Kara with the 2025 MLS Cup trophy">
+              <figcaption>With the 2025 MLS Cup.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="role">
+          <div class="when">2022 to 2023</div>
+          <div>
+            <h3>Customer Relationship Analyst</h3>
+            <div class="where">Nashville Predators, Nashville</div>
+            <ul>
+              <li>Led the rollout and administration of a new CRM platform, training 30+ employees across multiple venues.</li>
+              <li>Ran 50+ multi-channel sales and marketing campaigns, exceeding revenue goals by $300K.</li>
+              <li>Streamlined lead management with sales, marketing, and partnerships teams.</li>
+              <li>Supported sponsorship deal entry, renewals, and long-term planning.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="role">
+          <div class="when">2020 to now</div>
+          <div>
+            <h3>Founder</h3>
+            <div class="where">Higher Horses LLC, Wellington</div>
+            <ul>
+              <li>Run all operations for an international equine import business: budgeting, logistics, vendors, and compliance.</li>
+              <li>Manage international supplier partnerships and delivery for U.S. clients.</li>
+              <li>Pursue sponsor and brand partnerships for business development.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="role">
+          <div class="when">2018 to 2022</div>
+          <div>
+            <h3>B.S. Business Administration</h3>
+            <div class="where">University of Colorado Boulder, Leeds School of Business</div>
+            <ul>
+              <li>Business of Sports Program. Emphasis in Business Analytics &amp; Strategy and Entrepreneurship &amp; Computer Science Technology and Design.</li>
+            </ul>
+          </div>
         </div>
       </div>
+      <p class="tools"><strong>Tools I use:</strong> Salesforce Marketing Cloud, Salesforce Sales &amp; Service Cloud, Microsoft Dynamics, SQL/SOQL, Python, Power BI, Google Analytics, Google Ads, Adobe Creative Suite, HTML/CSS, Canva, and Asana.</p>
+      <a href="resume.pdf" class="download" target="_blank">Download my resume (PDF)</a>
+    </div>
+  </section>
 
-      <div class="job">
-        <div class="org">Nashville Predators<small>National Hockey League · Nashville, TN</small></div>
-        <div>
-          <h3>CRM Analyst</h3>
-          <ul>
-            <li>Supported CRM data, segmentation, and reporting for ticket sales and marketing teams.</li>
-            <li>Built audience lists and campaign reporting in Salesforce and SQL.</li>
-          </ul>
+  <section id="horses" class="horses">
+    <div class="wrap">
+      <img class="banner" src="images/ridgway.jpg" alt="The San Juan Mountains seen from the ranch site in Ridgway, Colorado">
+      <div class="cols">
+        <div class="text">
+          <h2>Higher Horses</h2>
+          <p>Grace came over from Europe in 2020, while I was in college in Colorado. She's been with me through college, a job in Nashville, and the move back to Florida.</p>
+          <p>I grew up competing in show jumping and now ride as an amateur. I still show occasionally, but these days it's mostly trail riding. Higher Horses LLC is my equestrian business, and we're building a ranch in Ridgway, Colorado.</p>
+          <div class="medal"><strong>Silver medal</strong>1.25m Young Rider Zone 4 Finals, Tryon International</div>
+          <a href="higherhorses/">Visit the Higher Horses site</a>
         </div>
+        <figure class="riding">
+          <img src="images/show-day.jpg" alt="Kara with her horse and ribbon after a show">
+          <figcaption>Show day.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section id="work">
+  <section id="interests">
     <div class="wrap">
-      <h2>Selected work</h2>
-      <div class="cards">
-        <div class="card">
-          <span class="tag">Lifecycle email</span>
-          <h3>Season ticket renewal program</h3>
-          <p>A segmented renewal email series for season ticket members, with separate tracks by plan type and a 30-day cadence.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Lead generation</span>
-          <h3>Journeys to leads</h3>
-          <p>Parallel Marketing Cloud journeys that turn match attendees and single-game buyers into qualified leads for the sales team.</p>
-        </div>
-        <div class="card">
-          <span class="tag">Paid media</span>
-          <h3>Stadium &amp; ticketing campaigns</h3>
-          <p>Multi-channel paid campaigns supporting a new stadium and major tournaments, tuned through creative testing to 5x+ ROAS.</p>
-        </div>
+      <h2>Outside of work</h2>
+      <div class="interests">
+        <div><img src="images/photo-1.jpg" alt="Rainbow umbrellas over a street"><h3>Photography</h3><p>Mostly horses, people, and travel.</p></div>
+        <div><img src="images/design-bottle.jpg" alt="3D render of a bottle Kara designed"><h3>Design</h3><p>Graphics, layouts, emails, 3D product renders, and this website.</p></div>
+        <div><img src="images/race.jpg" alt="Kara running a 5K"><h3>Health &amp; fitness</h3><p>Pilates, running, and staying active.</p><p>Most recent race: <a href="https://runsignup.com/Race/Results/190242/TeamResults/TeamDetails-47467-1251007" target="_blank">The Power of Sports 5K</a> in Boca Raton, October 2026. I ran 25:48, and our team finished first.</p></div>
       </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="wrap">
-      <h2>Skills &amp; tools</h2>
-      <div class="skills">
-        <span>Salesforce Marketing Cloud</span>
-        <span>Journey Builder</span>
-        <span>Salesforce CRM Admin</span>
-        <span>SQL</span>
-        <span>SOQL</span>
-        <span>HTML Email Development</span>
-        <span>Audience Segmentation</span>
-        <span>Paid Media Strategy</span>
-        <span>Creative Testing</span>
-        <span>Ticketing Operations</span>
-        <span>Sports Marketing</span>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="hh">
-        <div>
-          <p class="eyebrow">Also running</p>
-          <h2>Higher Horses LLC</h2>
-          <p>My equestrian business in South Florida. A full website for Higher Horses is coming soon.</p>
-        </div>
-        <div style="text-align:right">
-          <!-- When the Higher Horses site is live, change href="#" to its web address -->
-          <a href="#" class="btn">Coming soon</a>
-        </div>
+      <!-- PHOTO GALLERY: add photos named photo-2.jpg, photo-3.jpg ... up to photo-24.jpg to the images folder (photo-1 is on the Photography card).
+           Any that are missing are skipped, and the gallery stays hidden until there's at least one. -->
+      <div class="gallery" id="gallery" hidden>
+        <img src="images/photo-2.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-3.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-4.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-5.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-6.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-7.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-8.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-9.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-10.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-11.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-12.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-13.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-14.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-15.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-16.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-17.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-18.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-19.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-20.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-21.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-22.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-23.jpg" alt="" onerror="this.remove()">
+        <img src="images/photo-24.jpg" alt="" onerror="this.remove()">
       </div>
     </div>
   </section>
 
   <section id="contact" class="contact">
     <div class="wrap">
-      <h2>Let's talk</h2>
-      <p>I'm always happy to connect with people in sports business, CRM, and marketing.</p>
-      <div class="btns">
-        <a href="mailto:karaconstantakos@gmail.com" class="btn btn-primary">Email me</a>
-        <!-- Replace # with your LinkedIn profile URL -->
-        <a href="#" class="btn btn-outline">LinkedIn</a>
+      <h2>Contact</h2>
+      <p>Email is the best way to reach me.</p>
+      <div class="links">
+        <a href="mailto:karaconstantakos@gmail.com">karaconstantakos@gmail.com</a>
+        <a href="https://www.linkedin.com/in/kara-constantakos-478185170/" target="_blank">LinkedIn</a>
+        <!-- Instagram: replace # with your profile link, then delete the comment marks around it
+        <a href="#" target="_blank">Instagram</a> -->
       </div>
     </div>
   </section>
@@ -256,5 +292,12 @@
     <div class="wrap">© 2026 Kara Constantakos</div>
   </footer>
 
+  <script>
+    // Show the photo gallery only once at least one photo has loaded
+    window.addEventListener('load', function () {
+      var g = document.getElementById('gallery');
+      if (g && g.querySelector('img')) g.hidden = false;
+    });
+  </script>
 </body>
 </html>

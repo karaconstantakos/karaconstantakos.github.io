@@ -1,0 +1,115 @@
+/* Higher Horses Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --slate-900: #1f3038;
+  --slate-800: #2b4350;
+  --slate-700: #3f5d6b;
+  --slate-600: #4d6f7e;
+  --slate-500: #6f8c97;
+  --slate-300: #a3b8c0;
+  --slate-100: #d6e0e4;
+  --slate-050: #eef3f5;
+  --clay-700: #93432a;
+  --clay-600: #ab5135;
+  --clay-500: #c2643f;
+  --clay-400: #d07a55;
+  --clay-300: #d8a07a;
+  --clay-100: #f0dccb;
+  --drift-900: #463320;
+  --drift-700: #6f543a;
+  --drift-500: #8a6a4a;
+  --drift-300: #b89a78;
+  --drift-100: #e6dac9;
+  --bone-000: #fdfaf3;
+  --bone-100: #f6f1e7;
+  --bone-200: #ece3d3;
+  --bone-300: #e0d7c6;
+  --ink-900: #262320;
+  --ink-700: #44403a;
+  --ink-500: #6d655b;
+  --ink-400: #8c8479;
+  --ink-300: #b3aa9c;
+  --ink-200: #d8d0c2;
+  --white: #ffffff;
+  --success: #3d6b46;
+  --warning: #b07a35;
+  --danger: #9c3b2e;
+  --info: #3f5d6b;
+  --success-bg: #e6efe6;
+  --warning-bg: #f4e9d4;
+  --danger-bg: #f3e1dc;
+  --info-bg: #e2ebef;
+  --bg: var(--bone-100);
+  --bg-raised: var(--bone-000);
+  --bg-sunken: var(--bone-200);
+  --bg-inverse: var(--slate-800);
+  --fg1: var(--ink-900);
+  --fg2: var(--ink-500);
+  --fg3: var(--ink-400);
+  --fg-on-dark: var(--bone-100);
+  --fg-on-accent: var(--bone-000);
+  --brand: var(--slate-700);
+  --brand-hover: var(--slate-600);
+  --brand-press: var(--slate-800);
+  --accent: var(--clay-500);
+  --accent-hover: var(--clay-400);
+  --line: var(--bone-300);
+  --line-strong: var(--ink-300);
+  --line-on-dark: rgba(246,241,231,0.16);
+  --focus-ring: var(--clay-400);
+  --pine-900: var(--slate-900);
+  --pine-800: var(--slate-800);
+  --pine-700: var(--slate-700);
+  --pine-600: var(--slate-600);
+  --pine-500: var(--slate-500);
+  --pine-300: var(--slate-300);
+  --pine-100: var(--slate-100);
+  --pine-050: var(--slate-050);
+  --brass-700: var(--clay-700);
+  --brass-600: var(--clay-600);
+  --brass-500: var(--clay-500);
+  --brass-400: var(--clay-400);
+  --brass-300: var(--clay-300);
+  --brass-100: var(--clay-100);
+  --saddle-900: var(--drift-900);
+  --saddle-700: var(--drift-700);
+  --saddle-500: var(--drift-500);
+  --saddle-300: var(--drift-300);
+  --saddle-100: var(--drift-100);
+  --shadow-xs: 0 1px 2px rgba(33,31,27,0.06);
+  --shadow-sm: 0 1px 3px rgba(33,31,27,0.08), 0 1px 2px rgba(33,31,27,0.06);
+  --shadow-md: 0 4px 12px rgba(33,31,27,0.08), 0 2px 4px rgba(33,31,27,0.05);
+  --shadow-lg: 0 12px 32px rgba(33,31,27,0.12), 0 4px 8px rgba(33,31,27,0.06);
+  --shadow-inset: inset 0 1px 2px rgba(33,31,27,0.08);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+  --font-display: 'Cormorant Garamond', 'Hoefler Text', Georgia, serif;
+  --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+.hh-display { font-family: var(--font-display); font-size: 88px; line-height: 1.08; font-weight: 600; letter-spacing: -0.02em; }
+.hh-h1 { font-family: var(--font-display); font-size: 64px; line-height: 1.08; font-weight: 600; letter-spacing: -0.02em; }
+.hh-h2 { font-family: var(--font-display); font-size: 48px; line-height: 1.25; font-weight: 600; }
+.hh-h3 { font-family: var(--font-display); font-size: 36px; line-height: 1.25; font-weight: 600; }
+.hh-lead { font-family: var(--font-display); font-size: 28px; line-height: 1.25; font-weight: 400; font-style: italic; }
+.hh-h4 { font-family: var(--font-sans); font-size: 22px; line-height: 1.25; font-weight: 700; letter-spacing: -0.02em; }
+.hh-body { font-family: var(--font-sans); font-size: 16px; line-height: 1.65; font-weight: 400; }
+.hh-small { font-family: var(--font-sans); font-size: 14px; line-height: 1.5; font-weight: 400; }
+.hh-caption { font-family: var(--font-sans); font-size: 12px; line-height: 1.5; font-weight: 500; }
+.hh-eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 1.5; font-weight: 600; letter-spacing: 0.14em; }
+.hh-mono { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; font-weight: 400; letter-spacing: 0; }
