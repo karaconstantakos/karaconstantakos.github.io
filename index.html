@@ -41,17 +41,21 @@
     nav ul a:hover { color: var(--ocean); }
 
     /* Hero */
-    .hero { padding: 40px 0 0; }
-    .hero .wrap { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: end; }
-    .hero h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(64px, 9vw, 128px); line-height: .9; letter-spacing: -.02em; margin-bottom: 36px; }
-    .hero p { font-size: 19px; max-width: 30ch; color: var(--soft); }
-    .hero p strong { color: var(--ink); font-weight: 500; }
-    .hero figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: min(92vh, 860px); background: var(--ink); color: #fff; }
+    .hero .intro { display: flex; flex-direction: column; justify-content: flex-end; padding: 64px clamp(28px, 5vw, 72px); }
+    .hero h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(60px, 7.5vw, 116px); line-height: .9; letter-spacing: -.02em; margin-bottom: 32px; }
+    .hero p { font-size: 19px; max-width: 32ch; color: #c9d4d8; }
+    .hero p strong { color: #fff; font-weight: 500; }
+    .hero .photo { position: relative; min-height: 420px; }
+    .hero .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+    nav.over { position: absolute; top: 0; left: 0; right: 0; z-index: 2; }
+    nav.over .wrap { max-width: none; padding: 0 clamp(28px, 5vw, 72px); }
+    nav.over .name, nav.over ul a { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.45); }
     figcaption { font-size: 14px; color: var(--soft); margin-top: 10px; }
 
     /* About */
     .about { display: grid; grid-template-columns: 4fr 7fr; gap: 72px; align-items: start; }
-    .about img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; }
+    .about img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
     .about .text { max-width: 60ch; }
     .about .text p:first-child { font-family: "Cormorant Garamond", Georgia, serif; font-size: 30px; line-height: 1.25; margin-bottom: 24px; }
     .facts { margin-top: 40px; display: grid; grid-template-columns: max-content 1fr; border-top: 1px solid var(--line); }
@@ -101,7 +105,11 @@
     @media (max-width: 860px) {
       section { padding: 72px 0; }
       .wrap { padding: 0 22px; }
-      .hero .wrap, .about, .horses .cols, .interests { grid-template-columns: 1fr; gap: 36px; }
+      .hero { grid-template-columns: 1fr; }
+      .hero .photo { order: -1; min-height: 60vh; }
+      .hero .intro { padding: 40px 22px 56px; }
+      .about, .horses .cols, .interests { grid-template-columns: 1fr; gap: 36px; }
+      nav.over { position: static; background: var(--ink); }
       .about img { max-width: 360px; }
       .horses .riding { max-width: 320px; }
       .role { grid-template-columns: 1fr; gap: 6px; }
@@ -112,7 +120,8 @@
 </head>
 <body>
 
-  <nav>
+  <div style="position: relative">
+  <nav class="over">
     <div class="wrap">
       <a href="#" class="name">Kara Constantakos</a>
       <ul>
@@ -123,23 +132,20 @@
       </ul>
     </div>
   </nav>
-
   <header class="hero">
-    <div class="wrap">
-      <div>
-        <h1>Kara Constantakos</h1>
-        <p><strong>CRM and marketing strategy at Inter Miami CF.</strong> I also ride, take photos, and design. Based in South Florida.</p>
-      </div>
-      <figure>
-        <img src="images/grace-jumping.jpg" alt="Kara riding Grace over a jump">
-        <figcaption>Grace and me in the show ring.</figcaption>
-      </figure>
+    <div class="intro">
+      <h1>Kara Constantakos</h1>
+      <p><strong>CRM and marketing strategy at Inter Miami CF.</strong> I also ride, take photos, and design. Based in South Florida.</p>
+    </div>
+    <div class="photo">
+      <img src="images/trail-ride.jpg" alt="View between a horse's ears on a trail ride at sunset">
     </div>
   </header>
+  </div>
 
   <section id="about">
     <div class="wrap about">
-      <img src="images/kara-portrait.jpg" alt="Kara Constantakos">
+      <img src="images/kara.jpg" alt="Portrait of Kara Constantakos">
       <div class="text">
         <p>I work where marketing and data meet, and I like both sides of it.</p>
         <p>At Inter Miami CF I manage CRM and marketing strategy and operations: campaigns, paid media, and the Salesforce systems behind them.</p>
@@ -249,7 +255,6 @@
            Any that are missing are skipped, and the gallery stays hidden until there's at least one. -->
       <div class="gallery" id="gallery" hidden>
         <img src="images/photo-2.jpg" alt="" onerror="this.remove()">
-        <img src="images/photo-3.jpg" alt="" onerror="this.remove()">
         <img src="images/photo-4.jpg" alt="" onerror="this.remove()">
         <img src="images/photo-5.jpg" alt="" onerror="this.remove()">
         <img src="images/photo-6.jpg" alt="" onerror="this.remove()">
