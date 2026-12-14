@@ -380,3 +380,23 @@
     @media (max-width: 860px) { .home-logo.beach { height: 56vh; } .rot div { height: 40%; } }
     .home-intro .tagline { line-height: 1.7; }
     .beach .sig { text-shadow: 0 1px 10px rgba(10,30,40,.6); }
+
+    /* ===== Home: one consistent split layout ===== */
+    .home { align-items: start; }
+    .home > .home-photo.home-logo.beach { position: sticky; top: 0; height: 100vh; }
+    .home-main { min-height: 100vh; }
+    .home-intro { margin-top: 0; padding-top: 18vh; }
+    .home-main > section { padding: 0; margin-top: 96px; border-top: 1px solid var(--ink); padding-top: 22px; }
+    .home-main > section h2 { font-family: "Hanken Grotesk", Arial, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0; color: var(--soft); margin-bottom: 24px; }
+    .home-about .big, .home-contact p { font-size: clamp(26px, 2.4vw, 32px); }
+    .home-about p { max-width: 60ch; }
+    .home-main .life { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .home-main .life figcaption { font-size: 15px; }
+    .home-main .life figcaption strong { font-size: 22px; }
+    .home-foot { margin-top: 80px; color: var(--soft); font-size: 14px; }
+    @media (max-width: 860px) {
+      .home > .home-photo.home-logo.beach { position: relative; height: 56vh; }
+      .home-intro { padding-top: 34px; }
+      .home-main > section { margin-top: 64px; }
+      .home-main .life { grid-template-columns: 1fr; }
+    }
