@@ -374,8 +374,9 @@
     .waves .sand { fill: #e6d3b3; }
     @media (max-width: 860px) { .mono { width: 76px; height: 76px; font-size: 30px; margin-bottom: 18px; } .home-logo.beach { height: 52vh; } .waves { height: 22%; } }
     .rot { position: absolute; inset: 0; pointer-events: none; }
-    .rot div { position: absolute; left: 0; right: 0; bottom: 0; height: 40%; background-size: cover; filter: grayscale(1) contrast(1.25) brightness(1.15); mix-blend-mode: luminosity; opacity: 0; transition: opacity 1.8s ease; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%); mask-image: linear-gradient(to bottom, transparent, #000 45%); pointer-events: none; }
+    .rot div { position: absolute; left: 0; right: 0; bottom: 0; height: 50%; background-size: cover; filter: grayscale(1) contrast(1.25) brightness(1.15); mix-blend-mode: luminosity; opacity: 0; transition: opacity 1.8s ease; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%); mask-image: linear-gradient(to bottom, transparent, #000 45%); pointer-events: none; }
     .rot div.on { opacity: .85; }
     @media (prefers-reduced-motion: reduce) { .rot div { transition: none; } }
     @media (max-width: 860px) { .home-logo.beach { height: 56vh; } .rot div { height: 40%; } }
     .home-intro .tagline { line-height: 1.7; }
+    .beach .sig { text-shadow: 0 1px 10px rgba(10,30,40,.6); }
