@@ -93,15 +93,21 @@
       render();
     })();
 
-    // ---- Home panel: rotate background photos ----
+    // ---- Home panel: photo changes as you scroll ----
     (function () {
       var slides = document.querySelectorAll('.rot div');
-      if (slides.length < 2 || reduce) return;
-      var i = 0;
-      setInterval(function () {
-        slides[i].classList.remove('on');
-        i = (i + 1) % slides.length;
-        slides[i].classList.add('on');
-      }, 6000);
+      var place = document.querySelector('.credit-place');
+      if (slides.length < 2) return;
+      var cur = 0;
+      function update() {
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        var f = max > 0 ? window.scrollY / max : 0;
+        var i = Math.min(slides.length - 1, Math.floor(f * slides.length));
+        if (i === cur) return;
+        slides[cur].classList.remove('on'); slides[i].classList.add('on'); cur = i;
+        if (place) place.textContent = ', ' + slides[i].getAttribute('data-cap');
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      update();
     })();
 })();
