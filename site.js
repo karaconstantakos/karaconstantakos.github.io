@@ -92,4 +92,16 @@
       mobile.addEventListener('change', function () { single = spread * 2; render(); });
       render();
     })();
+
+    // ---- Home panel: rotate background photos ----
+    (function () {
+      var slides = document.querySelectorAll('.rot div');
+      if (slides.length < 2 || reduce) return;
+      var i = 0;
+      setInterval(function () {
+        slides[i].classList.remove('on');
+        i = (i + 1) % slides.length;
+        slides[i].classList.add('on');
+      }, 6000);
+    })();
 })();

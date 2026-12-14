@@ -373,6 +373,9 @@
     .waves .foam { fill: #f4ead9; opacity: .9; }
     .waves .sand { fill: #e6d3b3; }
     @media (max-width: 860px) { .mono { width: 76px; height: 76px; font-size: 30px; margin-bottom: 18px; } .home-logo.beach { height: 52vh; } .waves { height: 22%; } }
-    .home-logo.beach::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 42%; background: url("images/trail-ride.jpg") center 70% / cover; filter: grayscale(1); mix-blend-mode: luminosity; opacity: .55; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 60%); mask-image: linear-gradient(to bottom, transparent, #000 60%); pointer-events: none; }
-    @media (max-width: 860px) { .home-logo.beach { height: 56vh; } .home-logo.beach::before { height: 38%; } }
+    .rot { position: absolute; inset: 0; pointer-events: none; }
+    .rot div { position: absolute; left: 0; right: 0; bottom: 0; height: 40%; background-size: cover; filter: grayscale(1) contrast(1.25) brightness(1.15); mix-blend-mode: luminosity; opacity: 0; transition: opacity 1.8s ease; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%); mask-image: linear-gradient(to bottom, transparent, #000 45%); pointer-events: none; }
+    .rot div.on { opacity: .85; }
+    @media (prefers-reduced-motion: reduce) { .rot div { transition: none; } }
+    @media (max-width: 860px) { .home-logo.beach { height: 56vh; } .rot div { height: 40%; } }
     .home-intro .tagline { line-height: 1.7; }
