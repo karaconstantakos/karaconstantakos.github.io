@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography | Kara Constantakos</title>
+  <meta name="description" content="Travel photography by Kara Constantakos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="solid">
+    <div class="wrap">
+      <a href="index.html" class="name">Kara Constantakos</a>
+      <ul>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="horses.html">Higher Horses</a></li>
+        <li><a href="photography.html" aria-current="page">Photography</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="bookshelf" style="padding: 80px 0 110px">
+    <div class="wrap">
+      <h2>Photography</h2>
+      <p class="summary">Most of these are from trips: St. Vincent and the Grenadines, Guadeloupe, Colombia, and Amsterdam, plus a few from home in Florida.</p>
+      <div class="book" id="book" tabindex="0" aria-label="Photo book">
+        <div class="page left" id="pg-l"></div>
+        <div class="page right" id="pg-r"></div>
+      </div>
+      <div class="book-controls">
+        <button type="button" id="bk-prev">Previous</button>
+        <span class="count" id="bk-count" aria-live="polite"></span>
+        <button type="button" id="bk-next">Next</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Kara Constantakos</div>
+  </footer>
+  <script>
+    // Photo book pages. To change a caption, edit the place or date here.
+    var PHOTOS = [
+      { src: 'images/photo-1.jpg', place: "Colombia", date: "July 2026" },
+      { src: 'images/photo-2.jpg', place: "Bequia, the Grenadines", date: "November 2026" },
+      { src: 'images/photo-4.jpg', place: "Medellín, Colombia", date: "July 2026" },
+      { src: 'images/photo-5.jpg', place: "Bequia, the Grenadines", date: "November 2026" },
+      { src: 'images/photo-6.jpg', place: "Wellington, Florida", date: "September 2026" },
+      { src: 'images/photo-7.jpg', place: "Boynton Beach, Florida", date: "December 2026" },
+      { src: 'images/photo-8.jpg', place: "Amsterdam", date: "May 2026" },
+      { src: 'images/photo-9.jpg', place: "St. Vincent", date: "November 2026" },
+      { src: 'images/photo-10.jpg', place: "Colombia", date: "July 2026" },
+      { src: 'images/photo-11.jpg', place: "St. Vincent", date: "November 2026" },
+      { src: 'images/photo-12.jpg', place: "Guadeloupe", date: "June 2018" },
+      { src: 'images/photo-13.jpg', place: "Guadeloupe", date: "June 2018" },
+      { src: 'images/photo-14.jpg', place: "St. Vincent and the Grenadines", date: "" },
+      { src: 'images/photo-15.jpg', place: "Guadeloupe", date: "June 2018" },
+      { src: 'images/photo-16.jpg', place: "St. Vincent and the Grenadines", date: "" },
+      { src: 'images/photo-17.jpg', place: "Guadeloupe", date: "June 2018" },
+      { src: 'images/photo-18.jpg', place: "St. Vincent and the Grenadines", date: "" },
+      { src: 'images/photo-19.jpg', place: "St. Vincent and the Grenadines", date: "" },
+      { src: 'images/photo-20.jpg', place: "St. Vincent and the Grenadines", date: "" }
+    ];
+    var BOOK_TITLE = "<div class=\"pc words\"><h3>Photographs</h3><p>Mostly travel. The Grenadines, Guadeloupe, Colombia, and wherever else I end up.</p></div>";
+  </script>
+  <script src="site.js"></script>
+</body>
+</html>
