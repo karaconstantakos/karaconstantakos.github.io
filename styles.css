@@ -253,7 +253,7 @@
     .sheet .lead { font-size: 19px; }
     .sheet ul { padding-left: 20px; }
     .sheet li + li { margin-top: 6px; }
-    .results { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 6px; }
+    .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 6px; }
     .results div { border-top: 1px solid var(--line); padding-top: 10px; }
     .results b { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-variant-numeric: lining-nums; font-weight: 600; font-size: 40px; line-height: 1; color: var(--ocean); }
     .results span { font-size: 14px; color: var(--soft); }
